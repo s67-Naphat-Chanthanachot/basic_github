@@ -1,1 +1,0 @@
-Naphat Chanthanachot 6701016210341
