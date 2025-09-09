@@ -1,2 +1,1 @@
-# basic_github
-ลองใช้github
+Naphat Chanthanachot 6701016210341
